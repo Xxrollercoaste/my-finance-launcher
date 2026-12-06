@@ -1,8 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
   <title>My Finance</title>
 
   <link rel="apple-touch-icon" href="icon.png">
@@ -10,12 +12,45 @@
 
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="My Finance">
+  <meta name="mobile-web-app-capable" content="yes">
 
-  <meta http-equiv="refresh"
-      content="0;url=https://script.google.com/macros/s/AKfycbxZwrJp_iWBWrhA-QehyVFvKR7B5SDaUIzEwUHfP1W2vm5_h5nzHdoXBbdTjjFEBtO-NA/exec">
-    
+  <meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #f4f6fa;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html, body {
+        background: #0f172a;
+      }
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: 0;
+    }
+  </style>
 </head>
+
 <body>
-  <p>Opening My Finance...</p>
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbxZwrJp_iWBWrhA-QehyVFvKR7B5SDaUIzEwUHfP1W2vm5_h5nzHdoXBbdTjjFEBtO-NA/exec"
+    title="My Finance Tracker">
+  </iframe>
 </body>
 </html>
